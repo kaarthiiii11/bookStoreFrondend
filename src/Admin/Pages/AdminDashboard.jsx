@@ -1,6 +1,6 @@
 import React from 'react'
-import AdminHeader from '../Components/AdminHeader'
-import AdminSidebar from '../Components/AdminSidebar'
+import AdminHeader from '../components/AdminHeader'
+import AdminSidebar from '../components/AdminSidebar'
 import { FaBook, FaPeopleGroup, FaUsers } from 'react-icons/fa6'
 import { ResponsiveContainer, BarChart, XAxis, YAxis, Tooltip, Bar, CartesianGrid, Legend, Pie, PieChart } from 'recharts'
 
